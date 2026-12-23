@@ -78,22 +78,23 @@
     debug "^4.4.0"
     posthtml-match-helper "^2.0.3"
 
-"@11ty/eleventy-plugin-rss@^3.1.0":
-  version "3.1.0"
-  resolved "https://registry.yarnpkg.com/@11ty/eleventy-plugin-rss/-/eleventy-plugin-rss-3.1.0.tgz#122ecb34d3f99f2fc9eedc017ee7a554e0951e37"
-  integrity sha512-eby7wIYU3XBTAel8qPzbZSEhzNg/WXcAqNULYRqzMBU+gVlx4SL2mUvWDYxkp72KJqefnMMIo2Zz6w09N6S5XQ==
+"@11ty/eleventy-plugin-rss@^4.0.0":
+  version "4.0.1"
+  resolved "https://registry.yarnpkg.com/@11ty/eleventy-plugin-rss/-/eleventy-plugin-rss-4.0.1.tgz#f783c795eb25252eaf3fb7d0d867fef753e07672"
+  integrity sha512-LFAVnc56Laobs7L01zoUlLaiuxOzM7UIvgp5rGiLcj4r1Oc3xJ/Ibjiu/DDvKMTvSHyJ/tVSbJPKa8JbWP47zg==
   dependencies:
-    "@11ty/eleventy-utils" "^2.0.7"
-    "@11ty/posthtml-urls" "^1.0.3"
+    "@11ty/eleventy-utils" "^3.1.0"
+    "@11ty/posthtml-core" "^1.0.1"
+    "@11ty/posthtml-urls" "^2.0.0"
+    htmlparser2 "^12.0.0"
     obug "^3.0.0"
-    posthtml "^0.16.7"
 
 "@11ty/eleventy-utils@^2.0.1", "@11ty/eleventy-utils@^2.0.2", "@11ty/eleventy-utils@^2.0.7":
   version "2.0.7"
   resolved "https://registry.yarnpkg.com/@11ty/eleventy-utils/-/eleventy-utils-2.0.7.tgz#40fa604864d64e98412f4f068a34379b471beddd"
   integrity sha512-6QE+duqSQ0GY9rENXYb4iPR4AYGdrFpqnmi59tFp9VrleOl0QSh8VlBr2yd6dlhkdtj7904poZW5PvGr9cMiJQ==
 
-"@11ty/eleventy-utils@^3.0.1":
+"@11ty/eleventy-utils@^3.0.1", "@11ty/eleventy-utils@^3.1.0":
   version "3.1.0"
   resolved "https://registry.yarnpkg.com/@11ty/eleventy-utils/-/eleventy-utils-3.1.0.tgz#0050f4a41a2b3cf389910699e02ca9a03047a4f2"
   integrity sha512-yjszq5MlZzHhg9hSTRG2fKq5ynxYLE76DpapJVVYJ31VK+veR2ymFQb06oo4AQ8REze6WpDMiokegxHzI4oNkg==
@@ -142,6 +143,11 @@
   resolved "https://registry.yarnpkg.com/@11ty/lodash-custom/-/lodash-custom-4.17.21.tgz#a8d2e25a47ee3bb58b71cde4edc2ae8dd3d1b269"
   integrity sha512-Mqt6im1xpb1Ykn3nbcCovWXK3ggywRJa+IXIdoz4wIIK+cvozADH63lexcuPpGS/gJ6/m2JxyyXDyupkMr5DHw==
 
+"@11ty/posthtml-core@^1.0.1":
+  version "1.2.0"
+  resolved "https://registry.yarnpkg.com/@11ty/posthtml-core/-/posthtml-core-1.2.0.tgz#ccfc224c130d3b919d29416cdd3bb2b90fc32a30"
+  integrity sha512-SaesAMVMs6APsBMBWto5WSATE//qcmb40z1LAKMu5ez7xRlRp+ig3AEBojijCMmZzU8mylMCfGHYQMt0suv0Cg==
+
 "@11ty/posthtml-urls@^1.0.3":
   version "1.0.3"
   resolved "https://registry.yarnpkg.com/@11ty/posthtml-urls/-/posthtml-urls-1.0.3.tgz#68b4877dd0e41c7fcfb7b307d6b9fa9195b0da58"
@@ -151,6 +157,14 @@
     http-equiv-refresh "^2.0.1"
     list-to-array "^1.1.0"
     parse-srcset "^1.0.2"
+
+"@11ty/posthtml-urls@^2.0.0":
+  version "2.0.0"
+  resolved "https://registry.yarnpkg.com/@11ty/posthtml-urls/-/posthtml-urls-2.0.0.tgz#431ac667a5cb6576a0f7f4dcfae0955056f623f8"
+  integrity sha512-MIa/BYbwPLiOsLsT44Cqwt0XKrgxUlPKpu46gFTvAS6Ik6GzaVdFkyaxyl6IeZn6mDpAHO5ETY927FPaSrc2rg==
+  dependencies:
+    http-equiv-refresh "^2.0.1"
+    srcset "^5.0.3"
 
 "@11ty/recursive-copy@^4.0.6":
   version "4.0.6"
@@ -741,10 +755,24 @@ dom-serializer@^1.0.1:
     domhandler "^4.2.0"
     entities "^2.0.0"
 
+dom-serializer@^3.2.0:
+  version "3.2.0"
+  resolved "https://registry.yarnpkg.com/dom-serializer/-/dom-serializer-3.2.0.tgz#6ec97b581031b7520a48f908785fe80e5edc2c23"
+  integrity sha512-qSwy2wBIDAEcElArdIvo2TIarfWJuyKrtmNFPQ43l3ADeEdvXxTcmjFKb+Xw+1ryolATMQLCsecVnypTnFeHKg==
+  dependencies:
+    domelementtype "^3.0.0"
+    domhandler "^6.0.0"
+    entities "^9.0.0"
+
 domelementtype@^2.0.1, domelementtype@^2.2.0:
   version "2.3.0"
   resolved "https://registry.yarnpkg.com/domelementtype/-/domelementtype-2.3.0.tgz#5c45e8e869952626331d7aab326d01daf65d589d"
   integrity sha512-OLETBj6w0OsagBwdXnPdN0cnMfF9opN69co+7ZrbfPGrdpPVNBUj02spi6B1N7wChLQiPn4CSH/zJvXw56gmHw==
+
+domelementtype@^3.0.0:
+  version "3.0.0"
+  resolved "https://registry.yarnpkg.com/domelementtype/-/domelementtype-3.0.0.tgz#e6c0a24bd39ca5eb7ea67a98d2f699497d7bcc55"
+  integrity sha512-umCQid3jKbDmVjx8jGaW7uUykm4DEUeyV21hPxNMo2nV955DhUThwqyOIDtreepP31hl84X7G5U9ZfsWvIB3Pg==
 
 domhandler@^4.2.0, domhandler@^4.2.2:
   version "4.3.1"
@@ -752,6 +780,13 @@ domhandler@^4.2.0, domhandler@^4.2.2:
   integrity sha512-GrwoxYN+uWlzO8uhUXRl0P+kHE4GtVPfYzVLcUxPL7KNdHKj66vvlhiweIHqYYXWlw+T8iLMp42Lm67ghw4WMQ==
   dependencies:
     domelementtype "^2.2.0"
+
+domhandler@^6.0.0:
+  version "6.0.1"
+  resolved "https://registry.yarnpkg.com/domhandler/-/domhandler-6.0.1.tgz#75f351a03a6e10c35e08418f9cf0d287e00797cf"
+  integrity sha512-gYzvtM72ZtxQO0T048kd6HWSbbGCNOUwcnfQ01cqIJ4X2IYKFFHZ5mKvrQETcFXxsRObZulDaKmy//R7TPtsBg==
+  dependencies:
+    domelementtype "^3.0.0"
 
 domutils@^2.8.0:
   version "2.8.0"
@@ -761,6 +796,15 @@ domutils@^2.8.0:
     dom-serializer "^1.0.1"
     domelementtype "^2.2.0"
     domhandler "^4.2.0"
+
+domutils@^4.0.2:
+  version "4.1.2"
+  resolved "https://registry.yarnpkg.com/domutils/-/domutils-4.1.2.tgz#c94960cf772574b1013b6f73054be59046722fe2"
+  integrity sha512-oSgrKh9KaGyxAsJSThQksmgAExC1H+pns6jiR63KYshmOIO96L5mt77RwcjsVT9SyRH/AyjLOVqORK49HQ+XAg==
+  dependencies:
+    dom-serializer "^3.2.0"
+    domelementtype "^3.0.0"
+    domhandler "^6.0.0"
 
 duplexer@0.1.1:
   version "0.1.1"
@@ -815,10 +859,15 @@ entities@^6.0.1:
   resolved "https://registry.yarnpkg.com/entities/-/entities-6.0.1.tgz#c28c34a43379ca7f61d074130b2f5f7020a30694"
   integrity sha512-aN97NXWF6AWBTahfVOIrB/NShkzi5H7F9r1s9mD3cDj4Ko5f2qhhVoYMibXF7GlLveb/D2ioWay8lxI97Ven3g==
 
-entities@^8.1.0:
+entities@^8.0.0, entities@^8.1.0:
   version "8.1.0"
   resolved "https://registry.yarnpkg.com/entities/-/entities-8.1.0.tgz#9632d69619ebdbe0cf0ef22f53088fe5a2163d86"
   integrity sha512-kxL7msIffSuh9aaFAMD7rxAIuTRMAHMeBtgHW2yUdWw732ZNh4MehkF2gdjvtdmikkaIP9bFDDJOPlsvm7avrA==
+
+entities@^9.0.0:
+  version "9.0.0"
+  resolved "https://registry.yarnpkg.com/entities/-/entities-9.0.0.tgz#c45df3cdbc5ce805474759f4ec4ea7907d9d5477"
+  integrity sha512-oJFNDJg3kTPwAD1cNn2+WmUq4wFoo09npc3Ydf1D7ED4smRiWrsKnaLxykrTWgyGEcusc87P5dxlAleol9kpkg==
 
 errno@^1.0.0:
   version "1.0.0"
@@ -928,6 +977,16 @@ graceful-fs@^4.2.4:
     kind-of "^6.0.3"
     section-matter "^1.0.0"
     strip-bom-string "^1.0.0"
+
+htmlparser2@^12.0.0:
+  version "12.0.0"
+  resolved "https://registry.yarnpkg.com/htmlparser2/-/htmlparser2-12.0.0.tgz#6a679d0f57c525990f9cbad8a585b320ecc6d198"
+  integrity sha512-Tz7u1i95/g2x2jz81+x0FBVhBhY5aRTvD3tXXdFaljuNdzDLJ8UGNRrTcj2cgQvAg3iW/h77Fz15nLW0L0CrZw==
+  dependencies:
+    domelementtype "^3.0.0"
+    domhandler "^6.0.0"
+    domutils "^4.0.2"
+    entities "^8.0.0"
 
 htmlparser2@^7.1.1:
   version "7.2.0"
@@ -1491,6 +1550,11 @@ source-map-js@^1.2.1, source-map-js@^1.3.0:
   version "1.3.0"
   resolved "https://registry.yarnpkg.com/source-map-js/-/source-map-js-1.3.0.tgz#4456112bd033ae3ed9feaa584bec4f08a409b727"
   integrity sha512-pdUVfIWcK0kCgK831ibqkZDcL7I9zljjOu0TQFnA+fiQ6y1CYqYB7RkTOHHO45FGMg5P/Mvk/+4ToQ7gAYAL5Q==
+
+srcset@^5.0.3:
+  version "5.0.3"
+  resolved "https://registry.yarnpkg.com/srcset/-/srcset-5.0.3.tgz#4d174bcff89a4ac995ec3d23b213bf8661bbc8ca"
+  integrity sha512-AZswtOXIsu0LeHdo6YY7d0r2pCH2Rl1D8ae1utvXUX4GxG3RggsVUAOFX1r8RI4YHFMYb4g89+UBPBv3mNUU2g==
 
 ssri@^11.0.0:
   version "11.0.0"
